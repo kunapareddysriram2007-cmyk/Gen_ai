@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KLH AI — Sign In</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error": "#ffffff",
+            "surface-variant": "#e3e2e4",
+            "outline": "#76777d",
+            "on-primary-fixed-variant": "#3f465c",
+            "on-secondary-fixed": "#00174b",
+            "surface": "#faf9fb",
+            "inverse-on-surface": "#f2f0f3",
+            "tertiary-fixed-dim": "#b7c8e1",
+            "surface-container-high": "#e9e8ea",
+            "background": "#faf9fb",
+            "inverse-surface": "#2f3032",
+            "primary-container": "#131b2e",
+            "on-secondary-fixed-variant": "#003ea8",
+            "secondary": "#0051d5",
+            "on-tertiary-container": "#75859d",
+            "outline-variant": "#c6c6cd",
+            "surface-container-low": "#f4f3f5",
+            "primary-fixed": "#dae2fd",
+            "secondary-fixed": "#dbe1ff",
+            "inverse-primary": "#bec6e0",
+            "surface-container": "#efedf0",
+            "error-container": "#ffdad6",
+            "surface-tint": "#565e74",
+            "tertiary-fixed": "#d3e4fe",
+            "secondary-fixed-dim": "#b4c5ff",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#45464d",
+            "on-secondary": "#ffffff",
+            "on-secondary-container": "#fefcff",
+            "on-tertiary-fixed-variant": "#38485d",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#131b2e",
+            "primary": "#0f172a",
+            "surface-bright": "#faf9fb",
+            "tertiary-container": "#0b1c30",
+            "on-primary-container": "#7c839b",
+            "on-tertiary-fixed": "#0b1c30",
+            "primary-fixed-dim": "#bec6e0",
+            "surface-dim": "#dbd9dc",
+            "on-background": "#1b1c1e",
+            "secondary-container": "#316bf3",
+            "error": "#ba1a1a",
+            "on-surface": "#1b1c1e",
+            "surface-container-highest": "#e3e2e4",
+            "on-error-container": "#93000a",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#000000"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.75rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "body-md": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"],
+            "label-md": ["Inter", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between selection:bg-slate-900 selection:text-white">
+<!-- Subtle Top Branding Bar (Distraction-Free) -->
+<header class="w-full pt-8 pb-4 flex justify-center items-center">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white shadow-sm ring-1 ring-black/5">
+<span class="material-symbols-outlined text-[19px]">school</span>
+</div>
+<span class="text-[17px] font-semibold tracking-tight text-on-surface">KLH AI</span>
+</div>
+</header>
+<!-- Main Centered Authentication Stage (Claude & ChatGPT Inspired) -->
+<main class="w-full flex-1 flex flex-col items-center justify-center px-4 py-8">
+<div class="w-full max-w-[400px] flex flex-col items-center">
+<!-- Heading -->
+<div class="text-center mb-8">
+<h1 class="text-[32px] sm:text-[34px] font-semibold tracking-tight text-slate-900 leading-tight" id="auth-title">
+          Welcome back
+        </h1>
+<p class="text-[14px] text-slate-500 mt-2" id="auth-subtitle">
+          Sign in or create your KLH University account to continue
+        </p>
+</div>
+<!-- Auth Form Container -->
+<form class="w-full flex flex-col gap-3.5" onsubmit="event.preventDefault();">
+<!-- Input Field -->
+<div class="w-full flex flex-col">
+<label class="sr-only" for="auth-identifier">Email address or Roll number</label>
+<input class="w-full h-13 px-4 py-3.5 text-[15px] bg-white text-slate-900 placeholder:text-slate-400 rounded-xl border border-slate-300 hover:border-slate-400 focus:border-slate-900 focus:outline-none focus:ring-1 focus:ring-slate-900 transition-colors shadow-sm" id="auth-identifier" placeholder="Email address or Roll number" required="" type="text"/>
+</div>
+<!-- Primary Continue Button -->
+<button class="w-full h-12 bg-slate-900 hover:bg-black text-white text-[15px] font-medium rounded-xl flex items-center justify-center transition-all duration-150 shadow-sm active:scale-[0.99] cursor-pointer" id="btn-continue" type="submit">
+          Continue
+        </button>
+</form>
+<!-- Toggle Mode Link -->
+<div class="mt-4 text-center">
+<p class="text-[13.5px] text-slate-600" id="toggle-container">
+<span id="toggle-text">Don't have an account?</span>
+<button class="text-slate-900 font-semibold hover:underline ml-1 cursor-pointer focus:outline-none" id="toggle-btn" onclick="toggleAuthMode()" type="button">
+            Sign up
+          </button>
+</p>
+</div>
+<!-- Clean Divider -->
+<div class="relative w-full my-6 flex items-center justify-center">
+<div class="w-full border-t border-slate-200"></div>
+<span class="absolute bg-surface px-3 text-[11px] font-medium tracking-wider text-slate-400 uppercase">
+          OR
+        </span>
+</div>
+<!-- SSO / Social Alternatives -->
+<div class="w-full flex flex-col gap-2.5">
+<!-- Google SSO -->
+<button class="w-full h-12 px-4 bg-white hover:bg-slate-50 text-slate-700 text-[14px] font-medium rounded-xl border border-slate-300/90 flex items-center justify-center gap-3 transition-colors shadow-sm active:scale-[0.99] cursor-pointer" type="button">
+<svg class="w-4 h-4 shrink-0" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
+</svg>
+<span>Continue with Google</span>
+</button>
+<!-- Institutional SSO -->
+<button class="w-full h-12 px-4 bg-white hover:bg-slate-50 text-slate-700 text-[14px] font-medium rounded-xl border border-slate-300/90 flex items-center justify-center gap-3 transition-colors shadow-sm active:scale-[0.99] cursor-pointer" type="button">
+<span class="material-symbols-outlined text-[19px] text-slate-800">security</span>
+<span>Continue with KLH University SSO</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Distraction-Free Bottom Footer -->
+<footer class="w-full py-8 px-4 flex flex-col items-center gap-3 text-center">
+<p class="text-[12px] text-slate-500 max-w-sm leading-relaxed">
+      By continuing, you agree to KLH AI's 
+      <a class="underline hover:text-slate-800 transition-colors" href="#">Terms of Use</a> 
+      and 
+      <a class="underline hover:text-slate-800 transition-colors" href="#">Privacy Policy</a>.
+    </p>
+<div class="flex items-center gap-4 text-[12px] text-slate-400">
+<a class="hover:text-slate-600 transition-colors" href="#">Help</a>
+<span class="text-slate-300">•</span>
+<a class="hover:text-slate-600 transition-colors" href="#">Terms</a>
+<span class="text-slate-300">•</span>
+<a class="hover:text-slate-600 transition-colors" href="#">Privacy</a>
+</div>
+</footer>
+<!-- Toggle logic for minimal state interaction -->
+<script>
+    let isSignUp = false;
+    function toggleAuthMode() {
+      isSignUp = !isSignUp;
+      const title = document.getElementById('auth-title');
+      const subtitle = document.getElementById('auth-subtitle');
+      const toggleText = document.getElementById('toggle-text');
+      const toggleBtn = document.getElementById('toggle-btn');
+      const btnContinue = document.getElementById('btn-continue');
+      const input = document.getElementById('auth-identifier');
+
+      if (isSignUp) {
+        title.innerText = 'Create your account';
+        subtitle.innerText = 'Start research, study queries, and notes with KLH AI';
+        toggleText.innerText = 'Already have an account?';
+        toggleBtn.innerText = 'Log in';
+        btnContinue.innerText = 'Create account';
+        input.placeholder = 'Institutional email or Roll number';
+      } else {
+        title.innerText = 'Welcome back';
+        subtitle.innerText = 'Sign in or create your KLH University account to continue';
+        toggleText.innerText = "Don't have an account?";
+        toggleBtn.innerText = 'Sign up';
+        btnContinue.innerText = 'Continue';
+        input.placeholder = 'Email address or Roll number';
+      }
+    }
+  </script>
+</body></html>

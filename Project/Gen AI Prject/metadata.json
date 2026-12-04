@@ -1,0 +1,6 @@
+{
+  "name": "KLH AI — Campus Assistant",
+  "description": "Your AI assistant for KLH University — academic regulations, exam schedules, hostel guidelines, digital library access, and placement support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

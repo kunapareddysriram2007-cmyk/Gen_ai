@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;background-color:#0d1117;color:#f0f6fc;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"canvas":"#0d1117","sidebar":"#0a0e14","elevated":"#161b26","elevated-hover":"#1c2230","border-subtle":"#222a38","border-card":"#283142","accent":"#3b82f6","accent-hover":"#2563eb","text-primary":"#f0f6fc","text-secondary":"#94a3b8","text-muted":"#64748b","tertiary":"#b7c4ff","surface":"#0d1117","background":"#0d1117","on-surface":"#f0f6fc","on-surface-variant":"#94a3b8","outline":"#64748b","outline-variant":"#283142","surface-container-lowest":"#0a0e14","surface-container-low":"#0f141d","surface-container":"#161b26","surface-container-high":"#1c2230","surface-container-highest":"#242c3d","primary":"#3b82f6","on-primary":"#ffffff","secondary":"#60a5fa"},borderRadius:{"DEFAULT":"0.875rem","lg":"1.25rem","xl":"2rem","full":"9999px"},spacing:{"margin-mobile":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","margin":"2rem","space-xl":"2.5rem","space-sm":"0.5rem","space-md":"1rem","gutter-mobile":"1rem","gutter":"1.5rem"},fontFamily:{"body-md":["Inter", "sans-serif"],"code-block":["JetBrains Mono", "monospace"],"code-inline":["JetBrains Mono", "monospace"],"headline-lg":["Space Grotesk", "sans-serif"],"body-sm":["Inter", "sans-serif"],"headline-lg-mobile":["Space Grotesk", "sans-serif"],"headline-xl-mobile":["Space Grotesk", "sans-serif"],"label-md":["Inter", "sans-serif"],"label-sm":["Inter", "sans-serif"],"headline-md":["Space Grotesk", "sans-serif"],"headline-sm":["Space Grotesk", "sans-serif"],"headline-xl":["Space Grotesk", "sans-serif"],"body-lg":["Inter", "sans-serif"]}}}};</script></head><body class="bg-[#0d1117] font-body-md text-[#f0f6fc] antialiased selection:bg-[#3b82f6]/30 selection:text-white"><aside class="fixed left-0 top-0 h-screen w-64 bg-[#0a0e14] border-r border-[#212631] z-50 flex flex-col justify-between"><div class="flex flex-col h-full overflow-hidden"><!-- LOGO BRANDING -->
+<div class="h-16 px-space-md flex items-center justify-between border-b border-[#1c2230]/70"><div class="flex items-center gap-space-sm"><div class="relative w-8 h-8 rounded-lg bg-gradient-to-br from-[#1d4ed8] via-[#2563eb] to-[#0ea5e9] p-0.5 flex items-center justify-center shadow-lg shadow-blue-500/20 ring-1 ring-blue-400/30"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-5.25 6.557c0 1.5.75 3 2.25 3h6c1.5 0 2.25-1.5 2.25-3" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="flex flex-col"><span class="font-headline-sm text-sm font-semibold text-[#f0f6fc] tracking-tight flex items-center gap-1.5">KLH AI <span class="text-[10px] px-1.5 py-0.5 rounded bg-blue-500/10 text-blue-400 font-mono border border-blue-500/20">PRO</span></span><span class="font-label-sm text-[11px] text-[#8b949e]">KLH University</span></div></div><button class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8b949e] hover:bg-[#161b26] hover:text-[#f0f6fc] transition-colors" title="Toggle Sidebar" type="button"><span class="material-symbols-outlined text-[18px]">dock_to_right</span></button></div>
+<!-- NEW CHAT BUTTON -->
+<div class="px-space-md py-space-sm"><button class="w-full flex items-center justify-between px-space-md py-2.5 bg-[#161b26] hover:bg-[#1f2637] border border-[#283142] hover:border-blue-500/40 rounded-xl transition-all shadow-sm group" type="button"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px] text-blue-400 group-hover:scale-110 transition-transform">edit_square</span><span class="font-body-md text-sm text-[#f0f6fc] font-medium">New Chat</span></div><kbd class="font-code-block text-[11px] px-1.5 py-0.5 rounded bg-[#0d1117] text-[#8b949e] border border-[#283142]">Ctrl K</kbd></button></div>
+<!-- CHAT HISTORY NAVIGATION -->
+<div class="flex-1 overflow-y-auto px-space-md py-space-xs flex flex-col gap-space-sm"><nav class="flex flex-col gap-1"><div class="px-2 py-1"><span class="font-label-sm text-[11px] text-[#64748b] uppercase tracking-wider font-semibold">Today</span></div><a class="group flex items-center justify-between px-2.5 py-1.5 rounded-lg transition-colors bg-[#161b26] text-[#f0f6fc] border border-[#283142]/60" data-path="campus-assistant-chat" href="#"><div class="flex items-center gap-2 truncate flex-1"><span class="material-symbols-outlined text-[15px] text-blue-400">chat_bubble</span><span class="font-body-sm text-[13px] truncate">B.Tech CSE Attendance Criteria</span></div><span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 text-[#8b949e] hover:text-[#f0f6fc]">more_horiz</span></a><a class="group flex items-center justify-between px-2.5 py-1.5 rounded-lg text-[#94a3b8] hover:bg-[#161b26] hover:text-[#f0f6fc] transition-colors" data-path="end-semester-schedule" href="#"><div class="flex items-center gap-2 truncate flex-1"><span class="material-symbols-outlined text-[15px] text-[#64748b] group-hover:text-blue-400">chat_bubble</span><span class="font-body-sm text-[13px] truncate">End Semester Schedule 2025</span></div><span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 text-[#8b949e]">more_horiz</span></a><div class="px-2 pt-3 pb-1"><span class="font-label-sm text-[11px] text-[#64748b] uppercase tracking-wider font-semibold">Previous 7 Days</span></div><a class="group flex items-center justify-between px-2.5 py-1.5 rounded-lg text-[#94a3b8] hover:bg-[#161b26] hover:text-[#f0f6fc] transition-colors" data-path="hostel-fee-deadline" href="#"><div class="flex items-center gap-2 truncate flex-1"><span class="material-symbols-outlined text-[15px] text-[#64748b] group-hover:text-blue-400">chat_bubble</span><span class="font-body-sm text-[13px] truncate">Hostel Fee Payment Deadline</span></div><span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 text-[#8b949e]">more_horiz</span></a><a class="group flex items-center justify-between px-2.5 py-1.5 rounded-lg text-[#94a3b8] hover:bg-[#161b26] hover:text-[#f0f6fc] transition-colors" data-path="digital-library-portal" href="#"><div class="flex items-center gap-2 truncate flex-1"><span class="material-symbols-outlined text-[15px] text-[#64748b] group-hover:text-blue-400">chat_bubble</span><span class="font-body-sm text-[13px] truncate">Library Access &amp; Digital Portal</span></div><span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 text-[#8b949e]">more_horiz</span></a><div class="px-2 pt-3 pb-1"><span class="font-label-sm text-[11px] text-[#64748b] uppercase tracking-wider font-semibold">Earlier</span></div><a class="group flex items-center justify-between px-2.5 py-1.5 rounded-lg text-[#94a3b8] hover:bg-[#161b26] hover:text-[#f0f6fc] transition-colors" data-path="placement-registration" href="#"><div class="flex items-center gap-2 truncate flex-1"><span class="material-symbols-outlined text-[15px] text-[#64748b] group-hover:text-blue-400">chat_bubble</span><span class="font-body-sm text-[13px] truncate">Placement Cell Registration</span></div><span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 text-[#8b949e]">more_horiz</span></a><a class="group flex items-center justify-between px-2.5 py-1.5 rounded-lg text-[#94a3b8] hover:bg-[#161b26] hover:text-[#f0f6fc] transition-colors" data-path="faculty-advising-hours" href="#"><div class="flex items-center gap-2 truncate flex-1"><span class="material-symbols-outlined text-[15px] text-[#64748b] group-hover:text-blue-400">chat_bubble</span><span class="font-body-sm text-[13px] truncate">Faculty Advising Hours</span></div><span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 text-[#8b949e]">more_horiz</span></a></nav></div>
+<!-- USER FOOTER WITH DARK MODE INDICATOR -->
+<div class="p-space-sm bg-[#0a0e14] border-t border-[#1c2230] flex flex-col gap-1"><div class="flex items-center justify-between px-2 py-1.5 rounded-lg hover:bg-[#161b26] transition-colors"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center ring-1 ring-blue-400/40 text-white font-medium text-xs">CS</div><div class="flex flex-col"><span class="font-body-sm text-xs font-semibold text-[#f0f6fc]">Student Portal</span><span class="font-label-sm text-[11px] text-[#8b949e]">CS 3rd Year · ERP Sync</span></div></div><div class="flex items-center gap-1"><button class="w-7 h-7 rounded-md flex items-center justify-center text-[#8b949e] hover:bg-[#202736] hover:text-[#f0f6fc] transition-colors" title="Settings" type="button"><span class="material-symbols-outlined text-[17px]">settings</span></button><button class="w-7 h-7 rounded-md flex items-center justify-center text-blue-400 bg-blue-500/10 hover:bg-blue-500/20 transition-colors" title="Dark Mode Active" type="button"><span class="material-symbols-outlined text-[17px]">dark_mode</span></button></div></div></div></div></aside>
+<!-- MAIN APP BODY -->
+<div class="pl-64 bg-[#0d1117] min-h-screen flex flex-col"><header class="fixed top-0 left-64 right-0 h-16 bg-[#0d1117]/85 backdrop-blur-xl border-b border-[#212631] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2.5 lg:hidden"><div class="w-7 h-7 rounded-md bg-blue-600 flex items-center justify-center text-white"><span class="material-symbols-outlined text-[16px]">school</span></div><span class="font-semibold text-sm text-[#f0f6fc]">KLH AI</span></div><nav class="hidden lg:flex items-center gap-1 bg-[#161b26] p-1 rounded-xl border border-[#283142]" data-active-classes="text-white bg-[#222b3d] font-semibold"><a aria-current="page" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-[#f0f6fc] bg-[#222b3d] shadow-sm flex items-center gap-1.5" data-path="campus-assistant-chat" href="#"><span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span>Chat Stream</a><a class="px-3 py-1.5 rounded-lg text-xs font-medium text-[#94a3b8] hover:text-[#f0f6fc] hover:bg-[#1c2230] transition-colors" data-path="university-helpdocs" href="#">Campus Resources</a><a class="px-3 py-1.5 rounded-lg text-xs font-medium text-[#94a3b8] hover:text-[#f0f6fc] hover:bg-[#1c2230] transition-colors" data-path="account-settings" href="#">Preferences</a></nav></div><div class="flex items-center gap-space-sm"><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#161b26] hover:bg-[#202736] border border-[#283142] text-[#94a3b8] hover:text-[#f0f6fc] text-xs font-medium transition-all" type="button"><span class="material-symbols-outlined text-[16px]">ios_share</span><span class="hidden sm:inline">Share</span></button><button class="w-8 h-8 rounded-lg flex items-center justify-center bg-[#161b26] hover:bg-[#202736] border border-[#283142] text-[#8b949e] hover:text-red-400 transition-colors" title="Clear Session" type="button"><span class="material-symbols-outlined text-[17px]">delete_sweep</span></button><div class="w-8 h-8 rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 ring-2 ring-[#283142] flex items-center justify-center text-white text-xs font-semibold shadow-md">KL</div></div></header>
+<main class="w-full pt-16 bg-[#0d1117] flex-1 flex flex-col justify-between"><div class="flex flex-col w-full items-center px-space-md sm:px-space-lg">
+<div class="w-full max-w-3xl flex flex-col pt-8 pb-32"><!-- HERO GREETING WITH GLOWING CREST -->
+<section class="flex flex-col items-center text-center mt-4 mb-8">
+<div class="relative flex items-center justify-center mb-5 group">
+<div class="absolute inset-0 rounded-2xl bg-gradient-to-tr from-blue-600 to-cyan-400 blur-2xl opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
+<div class="relative w-20 h-20 rounded-2xl bg-gradient-to-b from-[#1b2230] to-[#121620] border border-[#2d3748] shadow-2xl flex items-center justify-center ring-1 ring-white/10 group-hover:scale-105 transition-transform duration-300">
+<!-- High-res Vector Emblem -->
+<svg class="w-11 h-11 text-blue-400" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4L4 14V22C4 32.5 12.5 42.1 24 45C35.5 42.1 44 32.5 44 22V14L24 4Z" fill="url(#crestGrad)" stroke="#38bdf8" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M24 13L13 18.5L24 24L35 18.5L24 13Z" fill="#38bdf8" fill-opacity="0.25" stroke="#93c5fd" stroke-linejoin="round" stroke-width="1.8"></path>
+<path d="M17 21.5V28C17 31.8 20.1 35 24 35C27.9 35 31 31.8 31 28V21.5" stroke="#60a5fa" stroke-linecap="round" stroke-width="1.8"></path>
+<path d="M24 24V35" stroke="#93c5fd" stroke-linecap="round" stroke-width="1.8"></path>
+<circle cx="24" cy="24" fill="#ffffff" r="2.5"></circle>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="crestGrad" x1="24" x2="24" y1="4" y2="45">
+<stop stop-color="#1e3a8a"></stop>
+<stop offset="1" stop-color="#0f172a"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</div>
+<h1 class="font-headline-lg text-3xl sm:text-4xl text-[#f0f6fc] tracking-tight mb-2 font-bold">
+    How can I help you today?
+  </h1>
+<p class="font-body-md text-sm sm:text-base text-[#94a3b8] max-w-lg">
+    Your AI assistant for KLH University. <span class="text-[#e2e8f0] font-medium">Your University. One Conversation Away.</span>
+</p>
+</section>
+<!-- MAIN CHAT INPUT CARD (Claude / ChatGPT Dark Style) -->
+<div class="w-full mb-6">
+<div class="bg-[#161b26] rounded-2xl border border-[#283142] shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-blue-500/50 focus-within:border-blue-500/80 focus-within:ring-2 focus-within:ring-blue-500/20 transition-all p-4 flex flex-col gap-3">
+<textarea class="w-full resize-none bg-transparent text-[#f0f6fc] placeholder:text-[#64748b] text-[15px] leading-relaxed focus:outline-none" id="chatInput" placeholder="Ask anything about KLH University (e.g. attendance criteria, hostel rules, syllabus, exam timetable)..." rows="3"></textarea>
+<div class="flex items-center justify-between pt-2 border-t border-[#222a38]">
+<div class="flex items-center gap-2 flex-wrap">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-[#94a3b8] hover:bg-[#202736] hover:text-[#f0f6fc] transition-colors" onclick="triggerFileUpload()" title="Attach syllabus, handbook or document" type="button">
+<span class="material-symbols-outlined text-[19px]">attach_file</span>
+</button>
+<input class="hidden" id="docUpload" type="file"/>
+<button class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1c2230] text-[#cbd5e1] text-xs font-medium border border-[#2d3748] hover:border-blue-500/40 hover:text-white transition-all shadow-inner" type="button">
+<span class="material-symbols-outlined text-[14px] text-blue-400">auto_awesome</span>
+<span>Academic Regulations 2024-25</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-[#94a3b8] hover:bg-[#202736] hover:text-[#f0f6fc] transition-colors" title="Voice input" type="button">
+<span class="material-symbols-outlined text-[19px]">mic</span>
+</button>
+<button class="w-9 h-9 rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 flex items-center justify-center text-white hover:from-blue-500 hover:to-blue-400 transition-all shadow-lg shadow-blue-600/30 hover:shadow-blue-500/50 hover:scale-105 active:scale-95" onclick="sendPrompt()" title="Send prompt" type="button">
+<span class="material-symbols-outlined text-[19px]">arrow_upward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- QUICK STARTER PROMPT PILLS -->
+<div class="flex flex-wrap items-center justify-center gap-2 mb-8 px-1">
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161b26] hover:bg-[#202736] hover:border-blue-500/40 hover:text-white text-[#cbd5e1] text-xs font-medium transition-all border border-[#283142] shadow-sm" onclick="insertPrompt('What is the CGPA cutoff for Dean\'s list?')" type="button">
+<span class="material-symbols-outlined text-[15px] text-blue-400">award_star</span>
+<span>What is the CGPA cutoff for Dean's list?</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161b26] hover:bg-[#202736] hover:border-blue-500/40 hover:text-white text-[#cbd5e1] text-xs font-medium transition-all border border-[#283142] shadow-sm" onclick="insertPrompt('Hostel curfew and leave application procedure')" type="button">
+<span class="material-symbols-outlined text-[15px] text-cyan-400">night_shelter</span>
+<span>Hostel curfew &amp; leave procedure</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161b26] hover:bg-[#202736] hover:border-blue-500/40 hover:text-white text-[#cbd5e1] text-xs font-medium transition-all border border-[#283142] shadow-sm" onclick="insertPrompt('How do I request an official transcript from university examination branch?')" type="button">
+<span class="material-symbols-outlined text-[15px] text-indigo-400">description</span>
+<span>How do I request an official transcript?</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161b26] hover:bg-[#202736] hover:border-blue-500/40 hover:text-white text-[#cbd5e1] text-xs font-medium transition-all border border-[#283142] shadow-sm" onclick="insertPrompt('Calculate my attendance condonation eligibility and fine bracket')" type="button">
+<span class="material-symbols-outlined text-[15px] text-emerald-400">calculate</span>
+<span>Calculate attendance eligibility</span>
+</button>
+</div>
+<!-- CATEGORIZED SUBJECT CARDS (2x2 Grid) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 w-full text-left">
+<!-- Academic & Syllabus -->
+<button class="group p-4 rounded-xl bg-[#161b26] hover:bg-[#1c2230] transition-all duration-200 text-left border border-[#283142] hover:border-blue-500/50 shadow-sm" onclick="insertPrompt('What are the academic regulation guidelines for exam grading, credits, and promotion rules across B.Tech degree tracks?')" type="button">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-[#202736] group-hover:bg-blue-600/20 flex items-center justify-center text-blue-400 group-hover:text-blue-300 transition-colors border border-[#2d3748]">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+</div>
+<span class="font-body-md text-sm font-semibold text-[#f0f6fc]">Academic &amp; Syllabus</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-[#64748b] group-hover:text-blue-400 group-hover:translate-x-1 transition-all">arrow_forward</span>
+</div>
+<p class="font-body-sm text-xs leading-relaxed text-[#94a3b8]">
+      Regulations handbook, CGPA grading scale, credit requirements, backlog criteria &amp; open electives.
+    </p>
+</button>
+<!-- Exams & Hall Tickets -->
+<button class="group p-4 rounded-xl bg-[#161b26] hover:bg-[#1c2230] transition-all duration-200 text-left border border-[#283142] hover:border-blue-500/50 shadow-sm" onclick="insertPrompt('Show me the upcoming end-semester timetable, hall ticket release date, and revaluation procedures.')" type="button">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-[#202736] group-hover:bg-blue-600/20 flex items-center justify-center text-blue-400 group-hover:text-blue-300 transition-colors border border-[#2d3748]">
+<span class="material-symbols-outlined text-[18px]">event_available</span>
+</div>
+<span class="font-body-md text-sm font-semibold text-[#f0f6fc]">Exams &amp; Hall Tickets</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-[#64748b] group-hover:text-blue-400 group-hover:translate-x-1 transition-all">arrow_forward</span>
+</div>
+<p class="font-body-sm text-xs leading-relaxed text-[#94a3b8]">
+      End-sem schedules, mid-term evaluation, revaluation submission windows &amp; ERP hall ticket downloads.
+    </p>
+</button>
+<!-- Campus Life & Facilities -->
+<button class="group p-4 rounded-xl bg-[#161b26] hover:bg-[#1c2230] transition-all duration-200 text-left border border-[#283142] hover:border-blue-500/50 shadow-sm" onclick="insertPrompt('What are the hostel regulations, digital library portal access steps, and bus transport routes?')" type="button">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-[#202736] group-hover:bg-blue-600/20 flex items-center justify-center text-blue-400 group-hover:text-blue-300 transition-colors border border-[#2d3748]">
+<span class="material-symbols-outlined text-[18px]">apartment</span>
+</div>
+<span class="font-body-md text-sm font-semibold text-[#f0f6fc]">Campus Life &amp; Facilities</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-[#64748b] group-hover:text-blue-400 group-hover:translate-x-1 transition-all">arrow_forward</span>
+</div>
+<p class="font-body-sm text-xs leading-relaxed text-[#94a3b8]">
+      Hostel leave &amp; warden protocols, digital library access, Wi-Fi configuration &amp; university bus routes.
+    </p>
+</button>
+<!-- Career & Placements -->
+<button class="group p-4 rounded-xl bg-[#161b26] hover:bg-[#1c2230] transition-all duration-200 text-left border border-[#283142] hover:border-blue-500/50 shadow-sm" onclick="insertPrompt('Where can I register for the Placement Cell, and what are the NOC guidelines for semester internships?')" type="button">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-[#202736] group-hover:bg-blue-600/20 flex items-center justify-center text-blue-400 group-hover:text-blue-300 transition-colors border border-[#2d3748]">
+<span class="material-symbols-outlined text-[18px]">work</span>
+</div>
+<span class="font-body-md text-sm font-semibold text-[#f0f6fc]">Career &amp; Placements</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-[#64748b] group-hover:text-blue-400 group-hover:translate-x-1 transition-all">arrow_forward</span>
+</div>
+<p class="font-body-sm text-xs leading-relaxed text-[#94a3b8]">
+      Placement Cell portal registration, internship NOC guidelines, resume vetting &amp; recruiting partner visits.
+    </p>
+</button>
+</div>
+</div>
+</div>
+<!-- FOOTER DISCLAIMER -->
+<footer class="w-full pb-5 pt-2 text-center">
+<p class="text-[12px] text-[#64748b] px-4">
+    For the latest official academic and administrative updates, please verify through the <a class="underline underline-offset-2 hover:text-[#94a3b8] transition-colors" href="#">KLH University ERP portal</a>.
+  </p>
+</footer>
+</main>
+</div>
+<script>
+    function insertPrompt(text) {
+      const input = document.getElementById('chatInput');
+      if (input) {
+        input.value = text;
+        input.focus();
+        input.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function triggerFileUpload() {
+      const upload = document.getElementById('docUpload');
+      if (upload) {
+        upload.click();
+      }
+    }
+
+    function sendPrompt() {
+      const input = document.getElementById('chatInput');
+      if (input && input.value.trim() !== '') {
+        const query = input.value.trim();
+        input.value = '';
+        console.log('Sending message to KLH Assistant:', query);
+      }
+    }
+
+    document.getElementById('chatInput')?.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendPrompt();
+      }
+    });
+</script>
+</body></html>
